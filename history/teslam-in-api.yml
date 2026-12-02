@@ -1,7 +1,7 @@
 url: https://teslam.in/api/v1/pleroma/healthcheck
 status: up
 code: 200
-responseTime: 366
-lastUpdated: 2026-12-01T11:35:21.858Z
+responseTime: 521
+lastUpdated: 2026-12-02T18:01:43.613Z
 startTime: 2023-07-02T13:12:00.000Z
 generator: Upptime <https://github.com/upptime/upptime>
